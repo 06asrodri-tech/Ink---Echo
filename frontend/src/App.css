@@ -1,0 +1,348 @@
+/* =========================
+   🌐 BASE / APP LAYOUT
+========================= */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* =========================
+   🧭 NAVBAR (FIXED)
+========================= */
+
+.navbar {
+  background: linear-gradient(90deg, #1a1235, #2a1f4f);
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow:
+    0 0 10px rgba(168, 85, 247, 0.3),
+    inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+/* LEFT SIDE (logo + title en línea) */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* LOGO MÁS GRANDE */
+.logo-img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* TEXTO LOGO */
+.logo-text {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+/* LINKS */
+.nav-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+/* 🔥 FIX LINKS AZULES */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+/* RIGHT SIDE */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+/* PROFILE */
+.profile img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 2px solid #38bdf8;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.profile img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #38bdf8;
+}
+
+/* LINK DEL LOGO (IMPORTANTE) */
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+/* =========================
+   📐 LAYOUT GENERAL
+========================= */
+
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+/* =========================
+   📚 SIDEBAR
+========================= */
+
+.sidebar {
+  width: 220px;
+  margin: 10px;
+  border-radius: 20px;
+
+  background: linear-gradient(180deg, #1a1235, #2a1f4f);
+  padding: 20px;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 0 15px rgba(168, 85, 247, 0.25),
+    inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.sidebar li:hover {
+  background: rgba(168, 85, 247, 0.2);
+  transform: translateX(5px);
+}
+
+/* Active */
+.sidebar .active {
+  background: rgba(56, 189, 248, 0.2);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: white;
+}
+
+/* =========================
+   📄 CONTENT
+========================= */
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* =========================
+   🃏 BOOK CARDS
+========================= */
+
+.books-container {
+  display: grid;
+
+  /* 🔥 2 columnas fijas en desktop */
+  grid-template-columns: repeat(2, 1fr);
+
+  /* espacio entre cards */
+  gap: 25px;
+
+  /* espacio interno para que no toque bordes */
+  padding: 25px;
+}
+
+.book-card {
+  position: relative;
+  display: flex;
+  gap: 15px;
+
+  background: #1e293b;
+  padding: 15px;
+
+  border-radius: 15px;
+  border: 2px solid transparent;
+
+  width: 100%;
+
+  /* ❌ IMPORTANTE: quitar margin en grid */
+  margin: 0;
+
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+}
+
+.book-card img {
+  width: 80px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.book-info h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.book-info h4 {
+  margin: 0;
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.book-info p {
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.song {
+  color: #38bdf8;
+  font-size: 13px;
+}
+
+/* Tag estilo sticker */
+.tag {
+  position: absolute;
+  top: -10px;
+  left: 10px;
+
+  padding: 5px 10px;
+  border-radius: 10px;
+
+  font-size: 12px;
+  font-weight: bold;
+  color: black;
+}
+
+/* =========================
+   🦶 FOOTER
+========================= */
+
+.footer {
+  margin: 10px;
+  padding: 15px;
+  border-radius: 20px;
+
+  background: linear-gradient(90deg, #1a1235, #2a1f4f);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 0 10px rgba(168, 85, 247, 0.2),
+    inset 0 0 5px rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-left img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+.footer-center {
+  font-style: italic;
+  color: #c4b5fd;
+}
+
+.footer-right {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-right span {
+  cursor: pointer;
+}
+
+.footer-right span:hover {
+  color: #38bdf8;
+}
+
+/* =========================
+   📱 RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: auto;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  .books-container {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+}
+.book-card img {
+  width: 80px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 10px;
+
+  /* mejora performance */
+  image-rendering: auto;
+}

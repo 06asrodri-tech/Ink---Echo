@@ -1,0 +1,107 @@
+/* =========================
+   🌐 RESET BÁSICO
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   🎨 VARIABLES DE TEMA
+========================= */
+
+:root {
+  --bg: #0f172a;
+  --text: #ffffff;
+
+  --primary: #38bdf8;
+  --secondary: #a855f7;
+
+  --card-bg: #1e293b;
+  --border: rgba(255, 255, 255, 0.1);
+
+  --shadow-glow: 0 0 15px rgba(168, 85, 247, 0.25);
+
+  --radius-sm: 10px;
+  --radius-md: 15px;
+  --radius-lg: 20px;
+
+  --transition: 0.2s ease;
+}
+
+/* =========================
+   🌙 BASE DEL DOCUMENTO
+========================= */
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* =========================
+   ⚛️ ROOT REACT CONTAINER
+========================= */
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   🔗 TIPOGRAFÍA GENERAL
+========================= */
+
+h1, h2, h3, h4, h5 {
+  color: var(--text);
+  font-weight: 600;
+}
+
+p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* =========================
+   🔘 ELEMENTOS BASE
+========================= */
+
+button {
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+input {
+  font-family: inherit;
+}
+
+/* =========================
+   🔥 LINKS GLOBAL
+========================= */
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--primary);
+}
+
+/* =========================
+   📱 RESPONSIVE BASE
+========================= */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}

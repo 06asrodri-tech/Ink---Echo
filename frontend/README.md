@@ -1,16 +1,128 @@
-# React + Vite
+# 📚 Ink & Echo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Ink & Echo** es una aplicación web que mezcla lectura, escritura y música en un solo espacio.
+La idea es que cada historia tenga una *vibe*: un libro, una emoción y una canción.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+* 📖 Explorar libros con reseñas y géneros
+* 🎧 Playlists según el mood de lectura
+* ✍️ Espacio de escritura con borradores y publicaciones
+* 👤 Perfil de usuario con libros guardados
+* ❤️ Sistema de likes (en desarrollo)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🖼️ Preview
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Home] (./capturasPantalla/captura-home.pgn)
+![Playlist] (./capturasPantalla/captura-playlist.pgn)
+![Profile] (./capturasPantalla/captura-profile.pgn)
+---
+
+## 🛠️ Tecnologías usadas
+
+### Frontend
+
+* React
+* React Router
+* CSS personalizado
+
+### Backend
+
+* Node.js
+* Express
+* CORS
+
+---
+
+## 🚀 Cómo ejecutar el proyecto
+
+### 1. Clonar repositorio
+
+```bash
+git clone https://github.com/tu-usuario/ink-and-echo.git
+```
+
+---
+
+### 2. Frontend
+
+```bash
+cd ink-and-echo
+npm install
+npm run dev
+```
+
+---
+
+### 3. Backend
+
+```bash
+cd backend
+npm install
+node server.js
+```
+
+---
+
+## 🌐 Puertos
+
+* Frontend → http://localhost:5173
+* Backend → http://localhost:3001
+
+---
+
+## 🔌 API Endpoints
+
+### GET libros
+
+```http
+GET /books
+```
+
+Devuelve la lista de libros con información como:
+
+* título
+* autor
+* género
+* canción asociada
+* imagen
+
+---
+
+## 🧠 Idea del proyecto
+
+Ink & Echo nace como una forma de conectar:
+
+> 📖 lo que lees
+> 🎧 lo que escuchas
+> ✍️ lo que escribes
+
+Todo en un mismo lugar.
+
+---
+
+## 🚧 Futuras mejoras
+
+* ❤️ Likes interactivos conectados al backend
+* 💾 Guardado en base de datos (MongoDB)
+* 👤 Sistema de usuarios real
+* 🎵 Integración con Spotify API
+* 🔍 Filtros por género
+
+---
+
+## 🙌 Autor
+
+Proyecto creado por **Alexander Rodriguez**
+
+---
+
+## 💬 Notas finales
+
+Este proyecto fue desarrollado como práctica de frontend + backend usando React y Node.js.
+
+---

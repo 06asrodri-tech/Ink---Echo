@@ -17,10 +17,14 @@ La idea es que cada historia tenga una *vibe*: un libro, una emoción y una canc
 
 ## 🖼️ Preview
 
-![Home] (./capturasPantalla/captura-home.pgn)
-![Playlist] (./capturasPantalla/captura-playlist.pgn)
-![Profile] (./capturasPantalla/captura-profile.pgn)
----
+## 🏠 Home
+![Home](./screenshots/captura-home.png)
+
+## 🎵 Playlist
+![Library](./screenshots/captura-playlist.png)
+
+## 👤 Profile
+![Profile](./screenshots/captura-profile.png)
 
 ## 🛠️ Tecnologías usadas
 
